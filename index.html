@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Відьмак 3: Дикий Гін — Огляд культової RPG гри</title>
     <meta name="description" content="Детальний огляд гри Відьмак 3: Дикий Гін. Дізнайтеся про відкритий світ Велену та Скелліґе, відьмацькі школи, магічні знаки та атмосферу фентезі.">
     <meta name="keywords" content="Відьмак 3, Дикий Гін, Ґеральт з Рівії, CD Projekt Red, RPG гра, відьмацькі знаки, Ґвінт">
@@ -28,26 +28,25 @@
                 <a href="#world">Світ</a>
                 <a href="#signs">Знаки</a>
                 <a href="#gallery">Галерея</a>
-                <a href="#feedback">Відгук</a>
             </nav>
         </div>
     </header>
 
     <main id="main-content" class="container">
-        
+
         <section class="card hero-section" id="intro">
             <h1 id="page-title">Відьмак 3: Дикий Гін — Огляд культової RPG</h1>
             <h2 class="visually-hidden">Загальний опис гри та головний герой</h2>
 
-            <article class="hero-card">
+            <figure class="hero-card">
                 <span class="badge" aria-label="Рейтинг гри: ТОП RPG">ТОП RPG</span>
-                <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" 
-                     alt="Відьмак Ґеральт з Рівії у бойовому спорядженні на тлі похмурого пейзажу" 
+                <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg"
+                     alt="Відьмак Ґеральт з Рівії у бойовому спорядженні на тлі похмурого пейзажу"
                      class="main-img">
-            </article>
+            </figure>
 
             <p class="intro">
-                <strong>«Відьмак 3: Дикий Гін»</strong> — це культова гра, розроблена польською студією CD Projekt Red. 
+                <strong>«Відьмак 3: Дикий Гін»</strong> — це культова гра, розроблена польською студією CD Projekt Red.
                 Гравці беруть на себе роль Ґеральта з Рівії, професійного мисливця на монстрів, який шукає свою прийомну дочку Цірі.
             </p>
         </section>
@@ -55,13 +54,38 @@
         <section class="card" id="world">
             <h2 class="section-title">Ігровий світ та сюжет</h2>
             <p>
-                Світ гри вражає своїми масштабами та деталізацією. Гравець має змогу досліджувати як засніжені гори Скелліґе, так і випалені війною землі Велена. 
+                Світ гри вражає своїми масштабами та деталізацією. Гравець має змогу досліджувати як засніжені гори Скелліґе, так і випалені війною землі Велена.
                 У цій грі важливу роль відіграє моральний вибір, де рішення рідко бувають чорно-білими, а наслідки можуть виявитися <em class="highlight">вкрай несподіваними</em>.
             </p>
 
+            <!-- Інтерактивні вкладки на чистому CSS -->
+            <div class="tabs" role="region" aria-label="Регіони гри">
+                <input type="radio" name="region-tab" id="tab-velen" checked>
+                <input type="radio" name="region-tab" id="tab-novigrad">
+                <input type="radio" name="region-tab" id="tab-skellige">
+
+                <div class="tab-labels">
+                    <label for="tab-velen">Велен</label>
+                    <label for="tab-novigrad">Новіград</label>
+                    <label for="tab-skellige">Скелліґе</label>
+                </div>
+
+                <div class="tab-panels">
+                    <div class="tab-panel" id="panel-velen">
+                        <p><strong>Нічия земля:</strong> похмурі болота, зруйновані села, густі ліси та небезпечні контракти. Тут розгортається одна з найсильніших сюжетних ліній гри — історія Кривавого Барона.</p>
+                    </div>
+                    <div class="tab-panel" id="panel-novigrad">
+                        <p><strong>Вільне місто:</strong> найбільший мегаполіс Континенту з інтригами кримінального світу, тавернами, полюванням на відьом і запеклими партіями в «Ґвінт».</p>
+                    </div>
+                    <div class="tab-panel" id="panel-skellige">
+                        <p><strong>Острови Скелліґе:</strong> суворі засніжені скелі, вікінґівські традиції, морські подорожі між островами та епічні саундтреки на тлі фіордів.</p>
+                    </div>
+                </div>
+            </div>
+
             <aside class="info-note" aria-label="Цікавий факт про гру">
                 <p>
-                    <strong>Цікавий факт за темою:</strong> Загальний обсяг сценарію «Відьмак 3: Дикий Гін» налічує понад 450 000 слів, що еквівалентно чотирьом об'ємним романам, а для озвучення всіх персонажів знадобилося понад 950 акторів у всьому світі.
+                    <strong>Цікавий факт:</strong> Загальний обсяг сценарію «Відьмак 3: Дикий Гін» налічує понад 450 000 слів, що еквівалентно чотирьом об'ємним романам, а для озвучення всіх персонажів знадобилося понад 950 акторів у всьому світі.
                 </p>
             </aside>
 
@@ -74,11 +98,44 @@
             </ul>
 
             <h3 class="section-title">Топ-3 найсильніші відьмацькі школи:</h3>
-            <ol>
-                <li>Школа Ведмедя (важка броня та потужний захист).</li>
-                <li>Школа Кота (швидкість та висока шкода від критичних ударів).</li>
-                <li>Школа Грифона (посилення магічних знаків та швидке відновлення енергії).</li>
-            </ol>
+            <div class="schools-grid">
+                <article class="school-card">
+                    <h4>1. Школа Ведмедя</h4>
+                    <p>Важка броня та потужний захист.</p>
+                    <div class="stat">
+                        <span>Захист</span>
+                        <div class="stat-bar"><span style="--val: 95%;"></span></div>
+                    </div>
+                    <div class="stat">
+                        <span>Швидкість</span>
+                        <div class="stat-bar"><span style="--val: 55%;"></span></div>
+                    </div>
+                </article>
+                <article class="school-card">
+                    <h4>2. Школа Кота</h4>
+                    <p>Швидкість та висока шкода від критичних ударів.</p>
+                    <div class="stat">
+                        <span>Атака</span>
+                        <div class="stat-bar"><span style="--val: 95%;"></span></div>
+                    </div>
+                    <div class="stat">
+                        <span>Захист</span>
+                        <div class="stat-bar"><span style="--val: 45%;"></span></div>
+                    </div>
+                </article>
+                <article class="school-card">
+                    <h4>3. Школа Грифона</h4>
+                    <p>Посилення знаків та швидке відновлення енергії.</p>
+                    <div class="stat">
+                        <span>Знаки</span>
+                        <div class="stat-bar"><span style="--val: 95%;"></span></div>
+                    </div>
+                    <div class="stat">
+                        <span>Атака</span>
+                        <div class="stat-bar"><span style="--val: 65%;"></span></div>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section class="card" id="signs">
@@ -121,105 +178,46 @@
                     </tbody>
                 </table>
             </div>
+
+            <!-- Акордеон на чистому HTML -->
+            <div class="accordion">
+                <details>
+                    <summary>Який знак найкорисніший для новачків?</summary>
+                    <p>На високих рівнях складності найчастіше використовують <strong>Квен</strong> — він поглинає удар ворога і прощає помилки під час ухилень.</p>
+                </details>
+                <details>
+                    <summary>Чи можна комбінувати знаки в бою?</summary>
+                    <p>Так! Класична зв'язка проти привидів: поставити <strong>Ірден</strong>, щоб матеріалізувати ворога, і добивати мечем або вогнем <strong>Іґні</strong>.</p>
+                </details>
+            </div>
         </section>
 
         <section class="card" id="gallery">
             <h2 class="section-title">Галерея світу</h2>
-            <div class="gallery grid-gallery">
-                <div class="gallery-card gallery-item">
-                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Ґеральт у бою">
-                </div>
-                <div class="gallery-card gallery-item">
-                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Пейзажі Велену">
-                </div>
-                <div class="gallery-card gallery-item">
-                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Острови Скелліґе">
-                </div>
+            <p class="section-hint">Наведіть курсор на картку, щоб побачити опис локації.</p>
+            <div class="gallery">
+                <figure class="gallery-card">
+                    <img src="https://wotpack.ru/wp-content/uploads/2021/06/The-Witcher-3-Geralt-Hunts-Beast.jpg" alt="Ґеральт у бою" loading="lazy">
+                    <figcaption>
+                        <strong>Ґеральт у бою</strong>
+                        <span>Срібний меч проти чудовиськ</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn07z7_3lYJsTtw_ArE9nmPW01lCCH6W4-xClLdXyfWWf-Go4azBbv_82N&s=10" alt="Пейзажі Велену" loading="lazy">
+                    <figcaption>
+                        <strong>Пейзажі Велену</strong>
+                        <span>Похмурі болота та густі ліси</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMkkKs38vMUpcS66gunvkS9BYB5y3XpY3WE4yUfTYJyvRAUgqDv7vwcdY&s=10" alt="Острови Скелліґе" loading="lazy">
+                    <figcaption>
+                        <strong>Острови Скелліґе</strong>
+                        <span>Засніжені вершини та море</span>
+                    </figcaption>
+                </figure>
             </div>
-        </section>
-
-        <section class="card" id="feedback">
-            <h2 class="section-title">Залишити відгук про гру</h2>
-
-            <form action="#" method="POST" class="feedback-form">
-                <div class="form-group">
-                    <label for="user-name">Ваше ім'я *</label>
-                    <input 
-                        type="text" 
-                        id="user-name" 
-                        name="user_name" 
-                        placeholder="Наприклад: Ґеральт із Рівії" 
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label for="user-email">Електронна пошта *</label>
-                    <input 
-                        type="email" 
-                        id="user-email" 
-                        name="user_email" 
-                        placeholder="witcher@kaermorhen.com" 
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label for="favorite-school">Ваша улюблена відьмацька школа</label>
-                    <select id="favorite-school" name="favorite_school">
-                        <option value="" disabled selected>--- Оберіть варіант ---</option>
-                        <option value="wolf">Школа Вовка</option>
-                        <option value="bear">Школа Ведмедя</option>
-                        <option value="cat">Школа Кота</option>
-                        <option value="griffin">Школа Грифона</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="user-message">Ваші враження від гри або побажання</label>
-                    <textarea 
-                        id="user-message" 
-                        name="user_message" 
-                        rows="4" 
-                        placeholder="Поділіться улюбленим квестом чи босом..."
-                    ></textarea>
-                </div>
-
-                <div class="form-group">
-                    <p class="group-title">Яке доповнення сподобалося найбільше?</p>
-                    <div class="option-item">
-                        <input 
-                            type="radio" 
-                            id="dlc-hearts" 
-                            name="favorite_dlc" 
-                            value="hearts_of_stone" 
-                            checked
-                        >
-                        <label for="dlc-hearts">Кам'яні серця (Hearts of Stone)</label>
-                    </div>
-                    <div class="option-item">
-                        <input 
-                            type="radio" 
-                            id="dlc-blood" 
-                            name="favorite_dlc" 
-                            value="blood_and_wine"
-                        >
-                        <label for="dlc-blood">Кров і вино (Blood and Wine)</label>
-                    </div>
-                </div>
-
-                <div class="form-group option-item">
-                    <input 
-                        type="checkbox" 
-                        id="terms" 
-                        name="terms" 
-                        required
-                    >
-                    <label for="terms">Я погоджуюсь на обробку персональних даних *</label>
-                </div>
-
-                <button type="submit" class="submit-btn">Надіслати відгук</button>
-            </form>
         </section>
 
     </main>
@@ -231,7 +229,7 @@
         </div>
     </footer>
 
-    <a href="#top" class="scroll-top btn-top" aria-label="Вгору">↑</a>
+    <a href="#top" class="scroll-top" aria-label="Повернутися вгору">↑</a>
 
 </body>
 </html>
